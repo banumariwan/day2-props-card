@@ -1,4 +1,4 @@
-# Day 2: React Profile Cards with Props
+# Project 2: React Profile Cards with Props
 
 ## 🎯 Project Overview
 A modern, responsive profile cards component built with React to demonstrate props, component composition, and mapping through data arrays.
